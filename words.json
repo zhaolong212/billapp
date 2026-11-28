@@ -882,6 +882,77 @@
         }
       ],
       "createdAt": 1794644223910
+    },
+    {
+      "id": "lib_859a9c56",
+      "name": "Lesson 2单词汇总",
+      "words": [
+        {
+          "en": "mountain",
+          "zh": "山"
+        },
+        {
+          "en": "beach",
+          "zh": "沙滩"
+        },
+        {
+          "en": "river",
+          "zh": "河流"
+        },
+        {
+          "en": "sea",
+          "zh": "海"
+        },
+        {
+          "en": "field",
+          "zh": "田地 田野"
+        },
+        {
+          "en": "lake",
+          "zh": "湖"
+        },
+        {
+          "en": "farm",
+          "zh": "农场"
+        },
+        {
+          "en": "forest",
+          "zh": "森林"
+        },
+        {
+          "en": "of",
+          "zh": "属于（某物）"
+        },
+        {
+          "en": "speak",
+          "zh": "会说，说话"
+        },
+        {
+          "en": "speak Chinese",
+          "zh": "说汉语"
+        },
+        {
+          "en": "capital city",
+          "zh": "首都城市"
+        },
+        {
+          "en": "star",
+          "zh": "星"
+        },
+        {
+          "en": "speak French",
+          "zh": "说法语"
+        },
+        {
+          "en": "the flag of my country",
+          "zh": "我国的国旗"
+        },
+        {
+          "en": "five yellow stars",
+          "zh": "五颗黄色的星星"
+        }
+      ],
+      "createdAt": 1795832123956
     }
   ]
 }
