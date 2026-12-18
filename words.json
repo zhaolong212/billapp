@@ -953,6 +953,89 @@
         }
       ],
       "createdAt": 1795832123956
+    },
+    {
+      "id": "lib_c1641086",
+      "name": "U4必背短语",
+      "words": [
+        {
+          "en": "a map of the world",
+          "zh": "一张世界地图"
+        },
+        {
+          "en": "look like",
+          "zh": "看起来像"
+        },
+        {
+          "en": "next to",
+          "zh": "紧邻"
+        },
+        {
+          "en": "the shape of China",
+          "zh": "中国的形状"
+        },
+        {
+          "en": "North America",
+          "zh": "北美洲"
+        },
+        {
+          "en": "the capital",
+          "zh": "首都"
+        },
+        {
+          "en": "speak English",
+          "zh": "说英语"
+        },
+        {
+          "en": "the flag of China",
+          "zh": "中国国旗"
+        },
+        {
+          "en": "yellow five-pointed star",
+          "zh": "黄色五角星"
+        },
+        {
+          "en": "fly over",
+          "zh": "飞过"
+        },
+        {
+          "en": "a trip around the world",
+          "zh": "一次环球旅行"
+        },
+        {
+          "en": "make the world beautiful",
+          "zh": "使世界变得美丽"
+        },
+        {
+          "en": "travel around the world",
+          "zh": "环游世界"
+        },
+        {
+          "en": "a book about my country",
+          "zh": "一本关于我的国家的书"
+        },
+        {
+          "en": "the capital of China",
+          "zh": "中国的首都"
+        },
+        {
+          "en": "five yellow stars",
+          "zh": "五颗黄色的星星"
+        },
+        {
+          "en": "many mountains and rivers",
+          "zh": "许多山脉和河流"
+        },
+        {
+          "en": "many famous places",
+          "zh": "许多著名的地方"
+        },
+        {
+          "en": "the scenery of Guilin",
+          "zh": "桂林山水"
+        }
+      ],
+      "createdAt": 1797581548489
     }
   ]
 }
